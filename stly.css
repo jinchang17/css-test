@@ -1,0 +1,176 @@
+body {
+    height: 100vh;
+}
+
+.one {
+    background-color: #1F2937;
+    padding: 5px;
+}
+
+.middletext {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+}
+
+ul {
+    color: white;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+}
+
+a {
+    color: white;
+    margin-left: 10px;
+}
+
+.blodtext {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.smailtext {
+    font-size: 8px;
+}
+
+.left .smailtext {
+    color: white;
+}
+
+.onebutton {
+    background-color: blue;
+    color: white;
+    padding: 5px 10px;
+    font-size: 8px;
+    border-radius: 20%;
+    width: 100px;
+    height: 75;
+}
+
+.Clannad-Promo {
+    height: 150px;
+    width: 200px;
+}
+
+.two .middletext {
+    color: black;
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+img {
+    height: 75px;
+    width: 75px;
+}
+
+.box {
+    width: 100px;
+}
+
+.center {
+    gap: 30px
+}
+
+.three {
+    padding: 75px;
+    background-color: #E5E7EB;
+}
+
+.three .middletext {
+    color: #1F2937;
+    font-size: 20px;
+    text-align: right;
+}
+
+.two {
+    padding: 20px;
+    padding-bottom: 40px;
+}
+
+.four {
+    padding: 20px 15px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.bluebox {
+    background-color: #3B82F6;
+    padding: 10px;
+    border-radius: 10px;
+    width: 600px;
+    height: 50px;
+
+}
+
+.bluebox .text {
+    color: white;
+}
+
+.bluebox .smailtext {
+    color: white;
+}
+
+.twobutton {
+    background-color: #3B82F6;
+    color: white;
+    padding: 5px 10px;
+    font-size: 8px;
+    border: 2px solid white;
+    border-radius: 5px;
+    width: 100px;
+
+}
+
+
+
+.up {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.under {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    max-width: 250px;
+    gap: 10px;
+}
+
+.onebutton {
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.three {
+    display: flex;
+    flex-direction: column;
+}
+
+.bluebox {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
